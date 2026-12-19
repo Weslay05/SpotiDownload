@@ -2,6 +2,12 @@
 
 Downloads songs from YouTube using metadata from third-party sources.
 
+This roughly works like this
+1. Downloads Song
+2. Gets Metadata from Youtube
+3. Normalizes to a custom LUFS defined in .env
+4. Embeds Metadata
+
 ## Quick Start
 
 ### Standard Installation (All Systems)
